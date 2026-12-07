@@ -10,17 +10,35 @@
 
 I build and run software products from Estonia. Most of that work is in private repositories. The public part is Home Assistant energy integrations and patches to the tools I use.
 
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/go-dark.svg"><img src="assets/icons/go-light.svg" width="26" height="26" alt="Go" title="Go"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/typescript-dark.svg"><img src="assets/icons/typescript-light.svg" width="26" height="26" alt="TypeScript" title="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/svelte-dark.svg"><img src="assets/icons/svelte-light.svg" width="26" height="26" alt="Svelte" title="Svelte"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/postgresql-dark.svg"><img src="assets/icons/postgresql-light.svg" width="26" height="26" alt="PostgreSQL" title="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg"><img src="assets/icons/python-light.svg" width="26" height="26" alt="Python" title="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/homeassistant-dark.svg"><img src="assets/icons/homeassistant-light.svg" width="26" height="26" alt="Home Assistant" title="Home Assistant"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/cloudflare-dark.svg"><img src="assets/icons/cloudflare-light.svg" width="26" height="26" alt="Cloudflare" title="Cloudflare"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/railway-dark.svg"><img src="assets/icons/railway-light.svg" width="26" height="26" alt="Railway" title="Railway"></picture>
+</p>
+
 ## Building
 
-- **[Tehtu](https://tehtu.com)** is accounting software for Estonian companies. Send in invoices and receipts, check what was read, confirm the entry. Behind that sit a double-entry ledger, invoicing, bank reconciliation, payroll and KMD/TSD tax returns, and a connector that lets an AI assistant prepare the work for your approval. Go, SvelteKit, PostgreSQL. In alpha at [tehtu.app](https://tehtu.app), with [docs](https://docs.tehtu.com).
-- **[Alakonnu Ralli](https://alakonnuralli.ee)** is the site and platform of a motorcycle roadbook rally in South Estonia: tickets, shop, training tracks and results from five editions. SvelteKit, PostgreSQL, Railway, Cloudflare.
+### <a href="https://tehtu.com"><img src="assets/brand/tehtu.svg" width="28" height="28" align="absmiddle" alt="Tehtu logo"></a> Tehtu
+
+Accounting software for Estonian companies. Send in invoices and receipts, check what was read, confirm the entry. Behind that sit a double-entry ledger, invoicing, bank reconciliation, payroll and KMD/TSD tax returns, and a connector that lets an AI assistant prepare the work for your approval. Go, SvelteKit, PostgreSQL.
+
+[tehtu.com](https://tehtu.com) · in alpha at [tehtu.app](https://tehtu.app) · [docs](https://docs.tehtu.com)
+
+### <a href="https://alakonnuralli.ee"><img src="assets/brand/alakonnu-ralli.png" width="28" height="28" align="absmiddle" alt="Alakonnu Ralli logo"></a> Alakonnu Ralli
+
+The site and platform of a motorcycle roadbook rally in South Estonia: tickets, shop, training tracks and results from five editions. SvelteKit, PostgreSQL, Railway, Cloudflare.
+
+[alakonnuralli.ee](https://alakonnuralli.ee)
 
 ## Open source
 
 - [battery_energy_trading](https://github.com/Tsopic/battery_energy_trading): Home Assistant integration that schedules battery charging and discharging against Nord Pool 15-minute spot prices.
-- [navimow-terranox-tools](https://github.com/Tsopic/navimow-terranox-tools): unofficial local-first tooling for Navimow Terranox mowers. Map, live status, schedule dry runs.
 - [nordpool](https://github.com/Tsopic/nordpool): my fork of the Nord Pool price integration, with 15-minute price periods.
-- [tmail-flutter](https://github.com/Tsopic/tmail-flutter): my fork of Linagora's JMAP mail client, with search and team mailbox changes.
 
 ## Upstream
 
