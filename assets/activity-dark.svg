@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 304" width="720" height="304" role="img" aria-labelledby="t d">
+<title id="t">Contribution activity for Tsopic</title>
+<desc id="d">44,917 contributions in the last 12 months, active on 358 of 366 days, longest streak 176 days. Line chart of weekly totals on a logarithmic scale; the busiest week had 12,058.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.num{font-size:30px;font-weight:600;fill:#f0f6fc}
+.lab{font-size:15px;fill:#9198a1}
+.axis{font-size:14px;fill:#9198a1}
+.val{font-size:15px;font-weight:600;fill:#f0f6fc}
+.tile{animation:rise .6s ease-out backwards}
+.line{stroke-dasharray:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .3s backwards}
+.wash{animation:fade 1s ease-out 2.2s backwards}
+.mark{animation:fade .4s ease-out 2.6s backwards}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out 3s infinite}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes fade{from{opacity:0}}
+@keyframes pulse{0%{transform:scale(1);opacity:.5}70%,100%{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{display:none}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb950" stop-opacity=".22"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></linearGradient></defs>
+<g class="tile" style="animation-delay:0ms" transform="translate(0,0)"><text x="0" y="32" class="num">44,917</text><text x="0" y="56" class="lab">contributions in a year</text></g><g class="tile" style="animation-delay:120ms" transform="translate(212,0)"><text x="0" y="32" class="num">358 of 366</text><text x="0" y="56" class="lab">active days</text></g><g class="tile" style="animation-delay:240ms" transform="translate(392,0)"><text x="0" y="32" class="num">176 days</text><text x="0" y="56" class="lab">longest streak</text></g><g class="tile" style="animation-delay:360ms" transform="translate(562,0)"><text x="0" y="32" class="num">12,058</text><text x="0" y="56" class="lab">busiest week</text></g>
+<line x1="50" x2="640" y1="235.3" y2="235.3" stroke="#3d444d" stroke-width="1"/><text x="42" y="240.3" text-anchor="end" class="axis">100</text>
+<line x1="50" x2="640" y1="175.4" y2="175.4" stroke="#3d444d" stroke-width="1"/><text x="42" y="180.4" text-anchor="end" class="axis">1k</text>
+<line x1="50" x2="640" y1="115.4" y2="115.4" stroke="#3d444d" stroke-width="1"/><text x="42" y="120.4" text-anchor="end" class="axis">10k</text>
+<line x1="50" x2="640" y1="250" y2="250" stroke="#3d444d" stroke-width="1"/>
+<text x="96.3" y="272" text-anchor="middle" class="axis">Jan</text><text x="188.8" y="272" text-anchor="middle" class="axis">Mar</text><text x="292.9" y="272" text-anchor="middle" class="axis">May</text><text x="397.1" y="272" text-anchor="middle" class="axis">Jul</text><text x="501.2" y="272" text-anchor="middle" class="axis">Sep</text><text x="593.7" y="272" text-anchor="middle" class="axis">Nov</text>
+<path class="wash" d="M50 216.1L61.6 199L73.1 234L84.7 213.9L96.3 222.9L107.8 228.3L119.4 212.7L131 204.1L142.5 237.8L154.1 207.7L165.7 110.6L177.3 120.7L188.8 205.6L200.4 212.6L212 213.2L223.5 208.3L235.1 217.1L246.7 207.4L258.2 214.8L269.8 212.7L281.4 218.5L292.9 213.6L304.5 209.6L316.1 213.4L327.6 192.6L339.2 191.6L350.8 170.7L362.4 203.3L373.9 207.4L385.5 210.7L397.1 211.2L408.6 234.5L420.2 198.5L431.8 209.1L443.3 194.2L454.9 198.5L466.5 225.1L478 225.1L489.6 209.5L501.2 209.5L512.7 226.2L524.3 211.8L535.9 212.2L547.5 211.7L559 193.9L570.6 166.9L582.2 168.6L593.7 158.4L605.3 142.4L616.9 155.1L628.4 181.3L640 173.5L640 250L50 250Z" fill="url(#g)"/>
+<path class="line" d="M50 216.1L61.6 199L73.1 234L84.7 213.9L96.3 222.9L107.8 228.3L119.4 212.7L131 204.1L142.5 237.8L154.1 207.7L165.7 110.6L177.3 120.7L188.8 205.6L200.4 212.6L212 213.2L223.5 208.3L235.1 217.1L246.7 207.4L258.2 214.8L269.8 212.7L281.4 218.5L292.9 213.6L304.5 209.6L316.1 213.4L327.6 192.6L339.2 191.6L350.8 170.7L362.4 203.3L373.9 207.4L385.5 210.7L397.1 211.2L408.6 234.5L420.2 198.5L431.8 209.1L443.3 194.2L454.9 198.5L466.5 225.1L478 225.1L489.6 209.5L501.2 209.5L512.7 226.2L524.3 211.8L535.9 212.2L547.5 211.7L559 193.9L570.6 166.9L582.2 168.6L593.7 158.4L605.3 142.4L616.9 155.1L628.4 181.3L640 173.5" pathLength="1" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="mark">
+<circle cx="165.7" cy="110.6" r="4" fill="#3fb950"/>
+<text x="174.7" y="105.6" text-anchor="start" class="val">12,058</text>
+<circle class="pulse" cx="640" cy="173.5" r="4" fill="#3fb950"/>
+<circle cx="640" cy="173.5" r="4" fill="#3fb950"/>
+<text x="649" y="177.5" class="val">1,076</text>
+</g>
+<text x="50" y="298" class="axis">Weekly totals on a log scale. Private repositories included.</text>
+</svg>
