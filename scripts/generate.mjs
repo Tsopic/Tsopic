@@ -11,7 +11,11 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const LOGIN = process.env.PROFILE_LOGIN || 'Tsopic';
-const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'assets');
+const HERE = dirname(fileURLToPath(import.meta.url));
+const OUT = join(HERE, '..', 'assets');
+
+// Technology marks shown under the intro. Path data and brand colours are vendored in icons.json.
+const ICONS = JSON.parse(readFileSync(join(HERE, 'icons.json'), 'utf8')).icons;
 
 // What the typing banner cycles through. Keep each line under 54 characters.
 const PHRASES = [
@@ -21,10 +25,11 @@ const PHRASES = [
 ];
 
 // GitHub's own text, border and contribution-green colours for each theme.
-// Backgrounds stay transparent so the images sit on the page surface.
+// Backgrounds stay transparent so the images sit on the page surface; `bg` is
+// only used to check that a colour reads against it.
 const THEMES = {
-  light: { fg: '#1f2328', muted: '#59636e', grid: '#d1d9e0', accent: '#1a7f37' },
-  dark: { fg: '#f0f6fc', muted: '#9198a1', grid: '#3d444d', accent: '#3fb950' },
+  light: { bg: '#ffffff', fg: '#1f2328', muted: '#59636e', grid: '#d1d9e0', accent: '#1a7f37' },
+  dark: { bg: '#0d1117', fg: '#f0f6fc', muted: '#9198a1', grid: '#3d444d', accent: '#3fb950' },
 };
 
 const SANS = `-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif`;
@@ -236,6 +241,32 @@ ${lines}
 `;
 }
 
+const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+const luminance = (hex) => {
+  const [r, g, b] = rgb(hex).map((c) => (c / 255 <= 0.03928 ? c / 255 / 12.92 : ((c / 255 + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+const contrast = (a, b) => {
+  const [hi, lo] = [luminance(a), luminance(b)].sort((p, q) => q - p);
+  return (hi + 0.05) / (lo + 0.05);
+};
+const mix = (a, b, k) =>
+  '#' + rgb(a).map((c, i) => Math.round(c + (rgb(b)[i] - c) * k).toString(16).padStart(2, '0')).join('');
+
+// The brand colour where it reads on this theme's page. A mark that would
+// vanish (Railway's near-black on the dark page) takes the text colour; a
+// faint one is nudged toward the text colour until it reaches 3:1.
+function iconColour(hex, t) {
+  if (contrast(hex, t.bg) < 1.6) return t.fg;
+  let colour = hex;
+  for (let k = 0.1; contrast(colour, t.bg) < 3 && k <= 1; k += 0.1) colour = mix(hex, t.fg, k);
+  return colour;
+}
+
+const iconSvg = (icon, t) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="${esc(icon.title)}">` +
+  `<title>${esc(icon.title)}</title><path fill="${iconColour(icon.hex, t)}" d="${icon.path}"/></svg>\n`;
+
 const summary = summarise(await load());
 mkdirSync(OUT, { recursive: true });
 
@@ -253,6 +284,8 @@ try {
 for (const [name, theme] of Object.entries(THEMES)) {
   writeFileSync(join(OUT, `activity-${name}.svg`), activitySvg(summary, theme));
   writeFileSync(join(OUT, `typing-${name}.svg`), typingSvg(theme));
+  mkdirSync(join(OUT, 'icons'), { recursive: true });
+  for (const icon of ICONS) writeFileSync(join(OUT, 'icons', `${icon.slug}-${name}.svg`), iconSvg(icon, theme));
 }
 console.log(
   `${LOGIN}: ${fmt(summary.total)} contributions, ${summary.activeDays}/${summary.dayCount} active days, ` +
