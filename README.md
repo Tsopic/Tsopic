@@ -11,7 +11,6 @@
 I build and run software products from Estonia. Most of that work is in private repositories. The public part is Home Assistant energy integrations and patches to the tools I use.
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/go-dark.svg"><img src="assets/icons/go-light.svg" width="26" height="26" alt="Go" title="Go"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/typescript-dark.svg"><img src="assets/icons/typescript-light.svg" width="26" height="26" alt="TypeScript" title="TypeScript"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/svelte-dark.svg"><img src="assets/icons/svelte-light.svg" width="26" height="26" alt="Svelte" title="Svelte"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/postgresql-dark.svg"><img src="assets/icons/postgresql-light.svg" width="26" height="26" alt="PostgreSQL" title="PostgreSQL"></picture>
@@ -25,7 +24,7 @@ I build and run software products from Estonia. Most of that work is in private 
 
 ### <a href="https://tehtu.com"><img src="assets/brand/tehtu.svg" width="28" height="28" align="absmiddle" alt="Tehtu logo"></a> Tehtu
 
-Accounting software for Estonian companies. Send in invoices and receipts, check what was read, confirm the entry. Behind that sit a double-entry ledger, invoicing, bank reconciliation, payroll and KMD/TSD tax returns, and a connector that lets an AI assistant prepare the work for your approval. Go, SvelteKit, PostgreSQL.
+Accounting software for Estonian companies. Send in invoices and receipts, check what was read, confirm the entry. Behind that sit a double-entry ledger, invoicing, bank reconciliation, payroll and KMD/TSD tax returns, and a connector that lets an AI assistant prepare the work for your approval. SvelteKit, PostgreSQL.
 
 [tehtu.com](https://tehtu.com) · in alpha at [tehtu.app](https://tehtu.app) · [docs](https://docs.tehtu.com)
 
