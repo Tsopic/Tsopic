@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 304" width="720" height="304" role="img" aria-labelledby="t d">
 <title id="t">Contribution activity for Tsopic</title>
-<desc id="d">51,229 contributions in the last 12 months, active on 365 of 370 days, longest streak 174 days. Line chart of weekly totals on a logarithmic scale; the busiest week had 12,058.</desc>
+<desc id="d">51,593 contributions in the last 12 months, active on 366 of 371 days, longest streak 174 days. Line chart of weekly totals on a logarithmic scale; the busiest week had 12,058.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
 .num{font-size:30px;font-weight:600;fill:#1f2328}
@@ -19,20 +19,20 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helveti
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{display:none}}
 </style>
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a7f37" stop-opacity=".22"/><stop offset="1" stop-color="#1a7f37" stop-opacity="0"/></linearGradient></defs>
-<g class="tile" style="animation-delay:0ms" transform="translate(0,0)"><text x="0" y="32" class="num">51,229</text><text x="0" y="56" class="lab">contributions in a year</text></g><g class="tile" style="animation-delay:120ms" transform="translate(212,0)"><text x="0" y="32" class="num">365 of 370</text><text x="0" y="56" class="lab">active days</text></g><g class="tile" style="animation-delay:240ms" transform="translate(392,0)"><text x="0" y="32" class="num">174 days</text><text x="0" y="56" class="lab">longest streak</text></g><g class="tile" style="animation-delay:360ms" transform="translate(562,0)"><text x="0" y="32" class="num">12,058</text><text x="0" y="56" class="lab">busiest week</text></g>
+<g class="tile" style="animation-delay:0ms" transform="translate(0,0)"><text x="0" y="32" class="num">51,593</text><text x="0" y="56" class="lab">contributions in a year</text></g><g class="tile" style="animation-delay:120ms" transform="translate(212,0)"><text x="0" y="32" class="num">366 of 371</text><text x="0" y="56" class="lab">active days</text></g><g class="tile" style="animation-delay:240ms" transform="translate(392,0)"><text x="0" y="32" class="num">174 days</text><text x="0" y="56" class="lab">longest streak</text></g><g class="tile" style="animation-delay:360ms" transform="translate(562,0)"><text x="0" y="32" class="num">12,058</text><text x="0" y="56" class="lab">busiest week</text></g>
 <line x1="50" x2="640" y1="235.3" y2="235.3" stroke="#d1d9e0" stroke-width="1"/><text x="42" y="240.3" text-anchor="end" class="axis">100</text>
 <line x1="50" x2="640" y1="175.4" y2="175.4" stroke="#d1d9e0" stroke-width="1"/><text x="42" y="180.4" text-anchor="end" class="axis">1k</text>
 <line x1="50" x2="640" y1="115.4" y2="115.4" stroke="#d1d9e0" stroke-width="1"/><text x="42" y="120.4" text-anchor="end" class="axis">10k</text>
 <line x1="50" x2="640" y1="250" y2="250" stroke="#d1d9e0" stroke-width="1"/>
-<text x="61.6" y="272" text-anchor="middle" class="axis">Jan</text><text x="154.1" y="272" text-anchor="middle" class="axis">Mar</text><text x="258.2" y="272" text-anchor="middle" class="axis">May</text><text x="362.4" y="272" text-anchor="middle" class="axis">Jul</text><text x="466.5" y="272" text-anchor="middle" class="axis">Sep</text><text x="559" y="272" text-anchor="middle" class="axis">Nov</text>
-<path class="wash" d="M50 213.9L61.6 222.9L73.1 228.3L84.7 212.7L96.3 204.1L107.8 237.8L119.4 207.7L131 110.6L142.5 120.7L154.1 205.6L165.7 212.6L177.3 213.2L188.8 208.3L200.4 217.1L212 207.4L223.5 214.8L235.1 212.7L246.7 218.5L258.2 213.6L269.8 209.6L281.4 213.4L292.9 192.6L304.5 191.6L316.1 170.7L327.6 203.3L339.2 207.4L350.8 210.7L362.4 211.2L373.9 234.5L385.5 198.5L397.1 209.1L408.6 194.2L420.2 198.5L431.8 225.1L443.3 225.1L454.9 209.5L466.5 209.5L478 226.2L489.6 211.8L501.2 212.2L512.7 211.7L524.3 193.9L535.9 166.9L547.5 168.6L559 158.4L570.6 142.4L582.2 155.1L593.7 181.3L605.3 173.5L616.9 161.1L628.4 157.6L640 166.8L640 250L50 250Z" fill="url(#g)"/>
-<path class="line" d="M50 213.9L61.6 222.9L73.1 228.3L84.7 212.7L96.3 204.1L107.8 237.8L119.4 207.7L131 110.6L142.5 120.7L154.1 205.6L165.7 212.6L177.3 213.2L188.8 208.3L200.4 217.1L212 207.4L223.5 214.8L235.1 212.7L246.7 218.5L258.2 213.6L269.8 209.6L281.4 213.4L292.9 192.6L304.5 191.6L316.1 170.7L327.6 203.3L339.2 207.4L350.8 210.7L362.4 211.2L373.9 234.5L385.5 198.5L397.1 209.1L408.6 194.2L420.2 198.5L431.8 225.1L443.3 225.1L454.9 209.5L466.5 209.5L478 226.2L489.6 211.8L501.2 212.2L512.7 211.7L524.3 193.9L535.9 166.9L547.5 168.6L559 158.4L570.6 142.4L582.2 155.1L593.7 181.3L605.3 173.5L616.9 161.1L628.4 157.6L640 166.8" pathLength="1" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61.3" y="272" text-anchor="middle" class="axis">Jan</text><text x="152.1" y="272" text-anchor="middle" class="axis">Mar</text><text x="254.2" y="272" text-anchor="middle" class="axis">May</text><text x="356.3" y="272" text-anchor="middle" class="axis">Jul</text><text x="458.5" y="272" text-anchor="middle" class="axis">Sep</text><text x="549.2" y="272" text-anchor="middle" class="axis">Nov</text>
+<path class="wash" d="M50 213.9L61.3 222.9L72.7 228.3L84 212.7L95.4 204.1L106.7 237.8L118.1 207.7L129.4 110.6L140.8 120.7L152.1 205.6L163.5 212.7L174.8 213.2L186.2 208.3L197.5 217.1L208.8 207.4L220.2 214.8L231.5 212.7L242.9 218.5L254.2 213.6L265.6 209.6L276.9 213.4L288.3 192.6L299.6 191.6L311 170.7L322.3 203.3L333.7 207.4L345 210.7L356.3 211.2L367.7 234.5L379 198.5L390.4 209.1L401.7 194.2L413.1 198.5L424.4 225.1L435.8 225.1L447.1 209.5L458.5 209.5L469.8 226.2L481.2 211.8L492.5 212.2L503.8 211.7L515.2 193.9L526.5 166.9L537.9 168.6L549.2 158.4L560.6 142.4L571.9 155.1L583.3 181.3L594.6 173.5L606 161.1L617.3 157.6L628.7 166.8L640 153L640 250L50 250Z" fill="url(#g)"/>
+<path class="line" d="M50 213.9L61.3 222.9L72.7 228.3L84 212.7L95.4 204.1L106.7 237.8L118.1 207.7L129.4 110.6L140.8 120.7L152.1 205.6L163.5 212.7L174.8 213.2L186.2 208.3L197.5 217.1L208.8 207.4L220.2 214.8L231.5 212.7L242.9 218.5L254.2 213.6L265.6 209.6L276.9 213.4L288.3 192.6L299.6 191.6L311 170.7L322.3 203.3L333.7 207.4L345 210.7L356.3 211.2L367.7 234.5L379 198.5L390.4 209.1L401.7 194.2L413.1 198.5L424.4 225.1L435.8 225.1L447.1 209.5L458.5 209.5L469.8 226.2L481.2 211.8L492.5 212.2L503.8 211.7L515.2 193.9L526.5 166.9L537.9 168.6L549.2 158.4L560.6 142.4L571.9 155.1L583.3 181.3L594.6 173.5L606 161.1L617.3 157.6L628.7 166.8L640 153" pathLength="1" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <g class="mark">
-<circle cx="131" cy="110.6" r="4" fill="#1a7f37"/>
-<text x="140" y="105.6" text-anchor="start" class="val">12,058</text>
-<circle class="pulse" cx="640" cy="166.8" r="4" fill="#1a7f37"/>
-<circle cx="640" cy="166.8" r="4" fill="#1a7f37"/>
-<text x="649" y="170.8" class="val">1,391</text>
+<circle cx="129.4" cy="110.6" r="4" fill="#1a7f37"/>
+<text x="138.4" y="105.6" text-anchor="start" class="val">12,058</text>
+<circle class="pulse" cx="640" cy="153" r="4" fill="#1a7f37"/>
+<circle cx="640" cy="153" r="4" fill="#1a7f37"/>
+<text x="649" y="157" class="val">2,360</text>
 </g>
 <text x="50" y="298" class="axis">Weekly totals on a log scale. Private repositories included.</text>
 </svg>
