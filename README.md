@@ -8,7 +8,7 @@
 </picture>
 </p>
 
-I build and run software products from Estonia. Most of that work is in private repositories. The public part is Home Assistant energy integrations and patches to the tools I use.
+I build and run software products from Estonia. Most of that work is in private repositories. My public work includes tools for Estonian businesses, social media scheduling and Home Assistant energy management.
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/typescript-dark.svg"><img src="assets/icons/typescript-light.svg" width="26" height="26" alt="TypeScript" title="TypeScript"></picture>
@@ -26,7 +26,7 @@ I build and run software products from Estonia. Most of that work is in private 
 
 Accounting software for Estonian companies. Send in invoices and receipts, check what was read, confirm the entry. Behind that sit a double-entry ledger, invoicing, bank reconciliation, payroll and KMD/TSD tax returns, and a connector that lets an AI assistant prepare the work for your approval. SvelteKit, PostgreSQL.
 
-[tehtu.com](https://tehtu.com) · in alpha at [tehtu.app](https://tehtu.app) · [docs](https://docs.tehtu.com)
+[tehtu.com](https://tehtu.com) · [tehtu.app](https://tehtu.app) · [docs](https://docs.tehtu.com)
 
 ### <a href="https://alakonnuralli.ee"><img src="assets/brand/alakonnu-ralli.png" width="28" height="28" align="absmiddle" alt="Alakonnu Ralli logo"></a> Alakonnu Ralli
 
@@ -36,6 +36,8 @@ The site and platform of a motorcycle roadbook rally in South Estonia: tickets, 
 
 ## Open source
 
+- [Estonia AI Kit](https://github.com/tehtu/estonia-ai-kit) is Tehtu’s fork of a toolkit for working with e-MTA, the Estonian e-Business Register, open data and banking through CLI tools, MCP servers and agent skills.
+- [Postiz Optimized](https://github.com/HMB-research/postiz-optimized) is a lightweight fork of the Postiz social media scheduler. Its Lite setup runs in two containers and can sleep between scheduled posts to save memory.
 - [battery_energy_trading](https://github.com/Tsopic/battery_energy_trading): Home Assistant integration that schedules battery charging and discharging against Nord Pool 15-minute spot prices.
 - [nordpool](https://github.com/Tsopic/nordpool): my fork of the Nord Pool price integration, with 15-minute price periods.
 
